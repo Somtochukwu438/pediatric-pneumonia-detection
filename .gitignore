@@ -1,0 +1,17 @@
+# Dataset - too large for GitHub
+chest_xray/
+
+# Model weights - too large for GitHub
+*.pth
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Environment
+ml_project_env/
+*.env
